@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stony Mad | Music & Studio Production</title>
+  <style>
+    :root {
+      --black: #0b0b0b;
+      --dark-yellow: #c9a227;
+      --text: #f5f5f5;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, Helvetica, sans-serif; }
+    body { background: var(--black); color: var(--text); line-height: 1.6; }
+    header { padding: 40px 20px; text-align: center; }
+    .logo { font-size: 40px; font-weight: bold; color: var(--dark-yellow); letter-spacing: 2px; }
+    .tagline { margin-top: 10px; color: #ccc; }
+    section { padding: 40px 20px; max-width: 1000px; margin: auto; }
+    h2 { color: var(--dark-yellow); margin-bottom: 20px; text-align: center; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card { background: #141414; padding: 20px; border-radius: 10px; border: 1px solid #222; }
+    .card h3 { color: var(--dark-yellow); margin-bottom: 10px; }
+    .contact { text-align: center; }
+    .buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-top: 20px; }
+    .btn { padding: 12px 20px; border-radius: 30px; text-decoration: none; color: var(--black); background: var(--dark-yellow); font-weight: bold; transition: 0.3s; }
+    .btn:hover { opacity: 0.8; }
+    footer { text-align: center; padding: 20px; color: #777; font-size: 14px; }
+    .logo-mark { width: 80px; height: 80px; margin: 0 auto 15px; border-radius: 50%; border: 3px solid var(--dark-yellow); display: flex; align-items: center; justify-content: center; font-weight: bold; color: var(--dark-yellow); font-size: 22px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-mark">SM</div>
+    <div class="logo">Stony Mad</div>
+    <p class="tagline">Music & Studio Production</p>
+  </header>
+
+  <section>
+    <h2>Listen to Our Work</h2>
+    <div class="card" style="text-align:center;">
+      <audio controls style="width:100%; max-width:600px; margin-bottom:10px;"><source src="track1.mp3" type="audio/mpeg"></audio>
+      <audio controls style="width:100%; max-width:600px; margin-bottom:10px;"><source src="track2.mp3" type="audio/mpeg"></audio>
+      <audio controls style="width:100%; max-width:600px;"><source src="track3.mp3" type="audio/mpeg"></audio>
+      <p style="margin-top:10px; color:#ccc;">Multiple sample productions by Stony Mad</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card"><h3>Music Production</h3><p>Custom beats & full song production.</p></div>
+      <div class="card"><h3>Recording Studio</h3><p>Professional vocal recording sessions.</p></div>
+      <div class="card"><h3>Mixing & Mastering</h3><p>Industry-ready sound quality.</p></div>
+      <div class="card"><h3>Artist Development</h3><p>Creative and career guidance.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Price Packages</h2>
+    <div class="services">
+      <div class="card"><h3>Recording</h3><p>From <strong>$15 / session</strong></p></div>
+      <div class="card"><h3>Beat Production</h3><p>From <strong>$30</strong></p></div>
+      <div class="card"><h3>Mixing & Mastering</h3><p>From <strong>$25</strong></p></div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Book a Session</h2>
+    <p>Fill the form below to book studio time or production service via WhatsApp.</p>
+    <form onsubmit="sendWhatsApp(); return false;" style="max-width:500px;margin:20px auto;">
+      <input id="name" type="text" placeholder="Your Name" required style="width:100%;padding:12px;margin-bottom:10px;border-radius:8px;border:none;" />
+      <input id="service" type="text" placeholder="Service Needed" required style="width:100%;padding:12px;margin-bottom:10px;border-radius:8px;border:none;" />
+      <textarea id="message" placeholder="Your Message" rows="4" style="width:100%;padding:12px;margin-bottom:15px;border-radius:8px;border:none;"></textarea>
+      <button type="submit" class="btn">Send via WhatsApp</button>
+    </form>
+
+    <script>
+      function sendWhatsApp() {
+        var name = document.getElementById('name').value;
+        var service = document.getElementById('service').value;
+        var message = document.getElementById('message').value;
+        var text = `Booking Request:%0AName: ${name}%0AService: ${service}%0AMessage: ${message}`;
+        window.open(`https://wa.me/250783096421?text=${text}`, '_blank');
+      }
+    </script>
+
+    <h2 style="margin-top:40px;">Contact & Social Media</h2>
+    <div class="buttons">
+      <a class="btn" href="https://wa.me/250783096421" target="_blank">WhatsApp</a>
+      <a class="btn" href="https://www.instagram.com/stonymad" target="_blank">Instagram</a>
+      <a class="btn" href="#" target="_blank">Facebook</a>
+      <a class="btn" href="#" target="_blank">TikTok</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Stony Mad Music Production. All rights reserved.
+  </footer>
+</body>
+</html>
